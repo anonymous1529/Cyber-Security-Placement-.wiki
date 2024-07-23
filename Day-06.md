@@ -38,6 +38,11 @@ Step 9: click on pc Go to Desktop in that select web browser.And enter the serve
 
 ![image](https://github.com/user-attachments/assets/2226bcb9-fecf-4c19-9c05-3d3ebfbd14bb)
 
+Step 10 : At last of left corner you see the Simulation click and play it. (You see that the packet transfer).
+
+![image](https://github.com/user-attachments/assets/d06214a8-4c94-4441-855e-6ca53dcac27c)
+
+
 
 
 
