@@ -15,3 +15,8 @@ Step 4: use cat command to view the text file.
 Step 5: crunch 3 4 text.
 
 ![kali-linux-2024 2-virtualbox-amd64  Running  - Oracle VM VirtualBox 27-07-2024 10_51_56](https://github.com/user-attachments/assets/32b1efe7-875d-4138-a575-7bcceb99e059)
+
+
+#John the ripper password cracking.
+
+![kali-linux-2024 2-virtualbox-amd64  Running  - Oracle VM VirtualBox 27-07-2024 12_42_29](https://github.com/user-attachments/assets/6bd3480d-b5db-4168-9601-62696c676bcb)
