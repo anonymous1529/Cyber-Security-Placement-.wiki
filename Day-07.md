@@ -34,3 +34,23 @@ step 8 : Go to pc and open web browser and search dns name.
 
 
 
+                                                                # Ollama - Offline AI
+
+Step 1: Open your browser and search for ollama and download and install.
+![image](https://github.com/user-attachments/assets/0e85653c-7664-49f3-aa4b-dd98a7d42c4a)
+
+![image](https://github.com/user-attachments/assets/8eccea0d-7293-449d-bfde-ec2c0afd6b27)
+![image](https://github.com/user-attachments/assets/32271086-9afc-44ee-bc50-16ee4c9d68e4)
+
+Step 2: And then open your windows command prompt and type "ollama run llama3" to start download ollama.
+![image](https://github.com/user-attachments/assets/f791620a-6090-4b1c-b8ce-a2d3c53e61c9)
+
+![image](https://github.com/user-attachments/assets/a42f7fc4-ccab-4b17-ad75-131df268fcae)
+
+Step 3: After downloading you can communicate with the ollama offline AI.
+
+![image](https://github.com/user-attachments/assets/47bd3b2d-8385-4504-bb39-2e946c8c8593)
+
+
+
+
