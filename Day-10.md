@@ -1,4 +1,4 @@
-#my sql
+# my sql
 Step 1: Download and install my sql.
 
 
